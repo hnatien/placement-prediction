@@ -44,4 +44,6 @@ python3 -m venv .venv
 ```
 
 Hoặc mở `notebooks/placement_prediction.ipynb` bằng Jupyter / VS Code, chọn kernel `.venv`, rồi chạy **Run All**.
+
+Google Colab: [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/hnatien/placement-prediction/blob/main/notebooks/placement_prediction.ipynb), rồi chọn **Runtime → Run all**. Ô đầu tiên của mục 3 tự tải repo về, không cần cài thêm gì.
 Mọi bước ngẫu nhiên dùng `random_state=42`, nên chạy lại sẽ cho cùng một kết quả.
