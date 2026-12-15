@@ -13,10 +13,17 @@ data/
   processed/
     train_raw.csv, test_raw.csv           # split 80/20 stratified, chưa xử lý
     train_processed.csv, test_processed.csv  # bỏ ID, mã hoá Yes/No → 1/0, thêm 2 biến mới (feature engineering)
-figures/                                   # biểu đồ EDA (PNG): 01–07
-notebooks/placement_prediction.ipynb       # notebook chính: EDA (mục 1–14)
+docs/coursework_brief.md                   # tóm tắt yêu cầu đồ án CMP6202
+figures/                                   # biểu đồ (PNG): 01–07 EDA, 08 confusion matrix, 09 trọng số mô hình
+notebooks/placement_prediction.ipynb       # notebook chính: EDA (mục 1–14), modelling (15–20), đánh giá (21–23)
 src/data_utils.py                          # hàm dùng chung: load, split, kiểm tra, mã hoá, tạo biến mới
 ```
+
+## Kết quả chính
+
+- Mô hình cuối: **Logistic Regression** (C = 0,1, 10 biến gốc), chọn bằng cross-validation 5 lần và `GridSearchCV` trên train set.
+- Trên test set: **F1 = 0,773** (lớp Placed), **accuracy = 0,808**.
+- Yếu tố quan trọng nhất: điểm năng khiếu (`AptitudeTestScore`), sau đó là placement training và hoạt động ngoại khoá.
 
 ## Cài đặt & chạy lại
 
