@@ -13,7 +13,6 @@ data/
   processed/
     train_raw.csv, test_raw.csv           # split 80/20 stratified, chưa xử lý
     train_processed.csv, test_processed.csv  # bỏ ID, mã hoá Yes/No → 1/0, thêm 2 biến mới (feature engineering)
-docs/coursework_brief.md                   # tóm tắt yêu cầu đồ án CMP6202
 figures/                                   # biểu đồ (PNG): 01–07 EDA, 08 confusion matrix, 09 trọng số mô hình
 notebooks/placement_prediction.ipynb       # notebook chính: EDA (mục 1–14), modelling (15–20), đánh giá (21–23)
 src/data_utils.py                          # hàm dùng chung: load, split, kiểm tra, mã hoá, tạo biến mới
