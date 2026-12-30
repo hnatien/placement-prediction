@@ -26,7 +26,7 @@ Windows (PowerShell):
 
 ```powershell
 python -m venv .venv
-.venv\Scripts\python -m pip install pandas numpy matplotlib seaborn scikit-learn jupyter
+.venv\Scripts\python -m pip install pandas numpy matplotlib seaborn "scikit-learn<1.10" jupyter
 .venv\Scripts\jupyter nbconvert --to notebook --execute --inplace notebooks/placement_prediction.ipynb
 ```
 
@@ -34,7 +34,7 @@ macOS / Linux:
 
 ```bash
 python3 -m venv .venv
-.venv/bin/python -m pip install pandas numpy matplotlib seaborn scikit-learn jupyter
+.venv/bin/python -m pip install pandas numpy matplotlib seaborn "scikit-learn<1.10" jupyter
 .venv/bin/jupyter nbconvert --to notebook --execute --inplace notebooks/placement_prediction.ipynb
 ```
 
